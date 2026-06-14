@@ -1,6 +1,6 @@
 # Test
 
-This is a smaple repository used for practicing Git and GitHub workflows.
+This is a sample repository used for practicing Git and GitHub workflows.
 
 ## Getting Started
 
